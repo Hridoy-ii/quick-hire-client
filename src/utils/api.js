@@ -1,4 +1,3 @@
-cat > src/utils/api.js <<EOF
 import axios from 'axios';
 
 const API_URL = import.meta.env.VITE_API_URL;
@@ -18,4 +17,3 @@ export const adminApi = axios.create({
     'x-admin-key': ADMIN_KEY 
   }
 });
-EOF
